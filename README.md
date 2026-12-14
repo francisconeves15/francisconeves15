@@ -31,17 +31,16 @@
 ###
 
 <div data-importer="socials" align="center">
-  <a href="francisconeves15.dev@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="32" alt="gmail logo"  />
+  <a href="mailto:francisconeves15.dev@gmail.com" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=francisconeves15.dev%40gmail.com&logo=minutemailer&label=&color=D14836&logoColor=white&style=for-the-badge" height="32" alt="email" />
   </a>
-  <a href="www.linkedin.com/in/francisconeves15" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="32" alt="linkedin logo"  />
+  <img width="24" />
+  <a href="https://www.linkedin.com/in/francisconeves15" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="32" alt="linkedin logo" />
   </a>
+  <img width="24" />
   <a href="https://codepen.io/francisconeves" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Codepen&logo=codepen&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge" height="32" alt="codepen logo"  />
-  </a>
-  <a href="https://open.spotify.com/user/31qkdg5i4hkkdcy6onhmuetownbu" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Spotify&logo=spotify&label=&color=000000&logoColor=1DB954&labelColor=&style=for-the-badge" height="32" alt="spotify logo"  />
+    <img src="https://img.shields.io/static/v1?message=Codepen&logo=codepen&label=&color=FFFFFF&logoColor=000000&style=for-the-badge" height="32" alt="codepen logo" />
   </a>
 </div>
 
@@ -52,13 +51,18 @@
   <img src="https://raw.githubusercontent.com/francisconeves15/francisconeves15/stats-output/stats.svg?hide_title=false&hide_rank=true&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=radical&locale=en&hide_border=false" height="150" alt="stats graph"  />
 </div> -->
 
-<!-- ### -->
+###
 
-<!-- <div data-importer="music" align="center">
-  <a href="https://open.spotify.com/user/31qkdg5i4hkkdcy6onhmuetownbu">
-    <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31qkdg5i4hkkdcy6onhmuetownbu&count=3&unique=1&footer=wave" alt="Spotify recently played"  />
-  </a>
-</div> -->
+
+
+<div data-importer="music" align="center">
+  
+  <div data-importer="music" align="center">
+    <a href="https://open.spotify.com/user/31qkdg5i4hkkdcy6onhmuetownbu">
+      <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31qkdg5i4hkkdcy6onhmuetownbu&count=3&unique=1" alt="Spotify recently played"  />
+    </a>
+  </div>
+</div>
 
 ###
 
