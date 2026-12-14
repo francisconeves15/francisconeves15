@@ -1,4 +1,4 @@
-<h2 data-importer="text" align="center">Heyy 👋! My name is Francisco Neves</h2>
+<h2 data-importer="text" align="center">Heyyy 👋! My name is Francisco Neves</h2>
 
 ###
 
@@ -42,16 +42,20 @@
 ###
 
 <div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/francisconeves15/francisconeves15/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=8&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-  <img src="https://raw.githubusercontent.com/francisconeves15/francisconeves15/stats-output/stats.svg?hide_title=false&hide_rank=true&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
+  <img src="https://raw.githubusercontent.com/francisconeves15/francisconeves15/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=8&theme=radical&hide_border=false" height="150" alt="languages graph"  />
+  <img src="https://raw.githubusercontent.com/francisconeves15/francisconeves15/stats-output/stats.svg?hide_title=false&hide_rank=true&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=radical&locale=en&hide_border=false" height="150" alt="stats graph"  />
 </div>
 
 ###
 
 <div data-importer="music" align="center">
   <a href="https://open.spotify.com/user/31qkdg5i4hkkdcy6onhmuetownbu">
-    <img src="[https://spotify-recently-played-readme.vercel.app/api?user=31qkdg5i4hkkdcy6onhmuetownbu&count=3&unique=false](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31qkdg5i4hkkdcy6onhmuetownbu&unique=1&footer=wave)" alt="Spotify recently played"  />
+    <img src="https://spotify-recently-played-readme.vercel.app/api?user=31qkdg5i4hkkdcy6onhmuetownbu&count=3&unique=false" alt="Spotify recently played"  />
   </a>
 </div>
+
+###
+
+<p data-importer="text" align="left">and finally this readme is more pretty</p>
 
 ###
