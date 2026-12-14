@@ -63,5 +63,3 @@
 ###
 
 <p data-importer="text" align="left">and finally this readme is more pretty</p>
-
-###
